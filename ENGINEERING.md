@@ -27,3 +27,11 @@ Le filtrage statique ne garantit pas la confidentialité des données intégrée
 ![Additional project entries](assets/catalog.webp)
 
 Les cartes de projets et les dossiers ne correspondent pas nécessairement un à un. / Project cards and dossiers do not necessarily map one-to-one.
+
+## v1.1.2 — Validation
+
+Cinq correctifs successifs et six passes Playwright ont accompagné la correction responsive. Les rapports finaux indiquent 340 mesures de non-régression, 300/300 contrôles de défilement et 12/12 scénarios des six stations (mobile FR 390 × 844 et ordinateur EN 1366 × 768). Aucun chevauchement scène/panneau ni déplacement involontaire des panneaux n’a été mesuré dans ces scénarios. Les deux CV publiés correspondent aux empreintes SHA-256 locales.
+
+Five successive patches and six Playwright passes supported the responsive fixes. Final reported results: 340 regression measurements, 300/300 scrolling checks and 12/12 station scenarios (French mobile and English desktop at the dimensions above). No scene/panel overlap or unintended panel movement was measured in these scenarios. Both production CVs matched their local SHA-256 hashes.
+
+Limites / Limitations: inspection visuelle ciblée, non exhaustive; huit avertissements GPU dans les deux dernières campagnes; couverture limitée aux configurations testées. / Targeted, non-exhaustive visual review; eight GPU warnings across the final two campaigns; coverage limited to tested configurations.

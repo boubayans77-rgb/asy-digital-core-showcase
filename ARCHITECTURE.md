@@ -25,3 +25,22 @@ The immersive scene is deferred. Technical dossiers reuse presentation component
 Le récit personnel comporte sept chapitres avec navigation dédiée. / The personal narrative contains seven chapters with dedicated navigation.
 
 ![Story navigation](assets/chapters.webp)
+
+## v1.1.2 — Responsive immersive layout
+
+La scène 3D et le panneau de description disposent de zones distinctes. Le panneau peut défiler indépendamment sur les petits écrans. Les animations décoratives sont séparées des éléments interactifs.
+
+The 3D scene and description panel occupy separate areas. The panel can scroll independently on small screens. Decorative animations are separated from interactive elements.
+
+### Responsive layout — Mobile / Desktop
+
+Captures issues des tests Playwright de la v1.1.2.
+Screenshots from the v1.1.2 Playwright test campaign.
+
+**Mobile — 390 x 844 (FR)**
+
+![Mobile station](assets/mobile-station-v112.jpg)
+
+**Desktop — 1366 x 768 (EN)**
+
+![Desktop station](assets/desktop-station-v112.jpg)

@@ -12,7 +12,7 @@ Portfolio personnel de génie informatique développé avec assistance IA par Ab
 
 A personal computer engineering portfolio developed with AI assistance, combining a recruiter-oriented interface and an interactive 3D environment to present academic and personal work.
 
-| Indicateur / Metric | v1.1.1 |
+| Indicateur / Metric | v1.1.2 |
 |---|---:|
 | Dossiers techniques / Engineering dossiers | 10 |
 | Expériences / Experiences | 2 |
@@ -35,9 +35,17 @@ A personal computer engineering portfolio developed with AI assistance, combinin
 |---:|---:|---:|---:|
 | 100 | 100 | 100 | 100 |
 
-Audit Lighthouse mobile de la page d’accueil en production, 1er décembre 2026 (heure locale). Résultats variables selon les conditions. / Production mobile landing-page audit, December 1, 2026 (local time). Results may vary.
+Audit Lighthouse mobile de la page d’accueil en production, 2 décembre 2026 (heure locale). Résultats variables selon les conditions. / Production mobile landing-page audit, December 2, 2026 (local time). Results may vary.
 
-![Résultats Lighthouse](assets/lighthouse.webp)
+![Résultats Lighthouse](assets/lighthouse-v112.webp)
+
+## v1.1.2 — Mobile Experience & CV Refinement
+
+Navigation mobile et défilement améliorés, panneaux de description séparés de la scène 3D, hologrammes stabilisés, CV bilingues plus aérés et parcours antéchronologique. Le récit personnel en sept chapitres est conservé.
+
+Improved mobile navigation and scrolling, separate 3D description panels, stable holograms, more spacious bilingual CVs and reverse-chronological career history. The seven-chapter personal narrative is preserved.
+
+Validation rapportée / Reported validation: 340 regression measurements, 300/300 scrolling checks, 12/12 station scenarios, no recorded JavaScript exceptions in the final campaigns.
 
 ## Documentation
 
